@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Account UI</title>
+    <style>
+        /* Basic styles for the body to center the content */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5; /* Light grey background */
+        }
+
+        /* The main white card container */
+        .account-card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 320px;
+        }
+
+        /* Styling for the balance display */
+        .balance {
+            font-size: 48px;
+            font-weight: 600;
+            color: #28a745; /* Green color for the amount */
+            margin: 0;
+            margin-bottom: 30px;
+        }
+
+        /* General button styles */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        /* Specific style for the Deposit button */
+        .btn-deposit {
+            background-color: #28a745; /* Green */
+            margin-bottom: 12px;
+        }
+
+        .btn-deposit:hover {
+            background-color: #218838; /* Darker green on hover */
+        }
+
+        /* Specific style for the Withdraw button */
+        .btn-withdraw {
+            background-color: #dc3545; /* Red */
+        }
+
+        .btn-withdraw:hover {
+            background-color: #c82333; /* Darker red on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="account-card">
+        <h1 class="balance">$0</h1>
+        <button class="btn btn-deposit">Deposit</button>
+        <button class="btn btn-withdraw">Withdraw</button>
+    </div>
+
+</body>
+</html>
